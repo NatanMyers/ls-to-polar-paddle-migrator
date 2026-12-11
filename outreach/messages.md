@@ -53,4 +53,4 @@ Would a quick 5-minute audit of your checkout/webhook setup be helpful?
 
 Best,  
 Nathan Myers  
-nossontzvim@gmail.com | https://x.com/MyersTzvi | https://github.com/nossontzvi/ls-to-polar-paddle-migrator
+nossontzvim@gmail.com | https://github.com/nossontzvi
