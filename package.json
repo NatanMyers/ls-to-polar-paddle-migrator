@@ -1,0 +1,49 @@
+{
+  "name": "ls-to-polar-paddle-migrator",
+  "version": "1.0.0",
+  "description": "Open-source Lemon Squeezy to Polar.sh / Paddle Billing code auditor, webhook adapter kit, DB ID mapper, and license-key compatibility layer.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ls-audit": "dist/scanner/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "scan": "tsx src/scanner/cli.ts",
+    "scan:fixture": "tsx src/scanner/cli.ts ./fixtures/mock-ls-app --output ./fixtures/mock-ls-app/MIGRATION_AUDIT.md",
+    "lead-check": "tsx outreach/lead-checker.ts"
+  },
+  "keywords": [
+    "lemon-squeezy",
+    "lemonsqueezy",
+    "polar",
+    "paddle",
+    "billing-migration",
+    "webhooks",
+    "saas",
+    "typescript"
+  ],
+  "author": "Nathan Myers <nossontzvim@gmail.com>",
+  "homepage": "https://github.com/nossontzvi/ls-to-polar-paddle-migrator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nossontzvi/ls-to-polar-paddle-migrator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nossontzvi/ls-to-polar-paddle-migrator/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,22 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                         String        @id @default(cuid())
+  email                      String        @unique
+  lemonSqueezyCustomerId     String?       @unique @map("lemon_squeezy_customer_id")
+  subscriptions              Subscription[]
+}
+
+model Subscription {
+  id                             String   @id @default(cuid())
+  userId                         String
+  lemonSqueezySubscriptionId     String   @unique @map("lemon_squeezy_subscription_id")
+  lemonSqueezyVariantId          String   @map("lemon_squeezy_variant_id")
+  status                         String
+  renewsAt                       DateTime?
+  endsAt                         DateTime?
+  user                           User     @relation(fields: [userId], references: [id])
+}

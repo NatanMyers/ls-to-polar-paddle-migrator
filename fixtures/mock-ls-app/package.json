@@ -1,0 +1,10 @@
+{
+  "name": "mock-ls-saas-app",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@lemonsqueezy/lemonsqueezy.js": "^3.4.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0"
+  }
+}

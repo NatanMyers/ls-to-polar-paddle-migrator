@@ -1,0 +1,5 @@
+# Add up to 25 public indie SaaS domains (one per line) to check for public
+# lemon.js / lemonsqueezy.com checkout links. Lines starting with # are ignored.
+# Example:
+# your-target-saas-1.com
+# your-target-saas-2.io

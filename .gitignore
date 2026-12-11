@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+
+# Private local mission & outreach files (NEVER commit publicly)
+AGENT_MISSION.md
+README_NEXT.md
+outreach/SEND_QUEUE.md
+outreach/targets*.txt
+outreach/targets*.csv
+outreach/results*.json
+outreach/results*.csv
+
+# Generated audit outputs
+MIGRATION_AUDIT.md
+fixtures/mock-ls-app/MIGRATION_AUDIT.md
