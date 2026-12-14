@@ -109,7 +109,7 @@ if (
 Card-backed active subscriptions can be migrated without forcing customers to re-enter payment details by coordinating a token export/import between Lemon Squeezy and your destination MoR.
 
 ### Phase 1 — Codebase Audit & Target Setup (Day 1)
-- [ ] Run `npx ls-audit ./your-repo` (from [`nossontzvi/ls-to-polar-paddle-migrator`](https://github.com/nossontzvi/ls-to-polar-paddle-migrator)) to generate `MIGRATION_AUDIT.md` and inventory every SDK call, webhook, DB column, and license-key call.
+- [ ] Run `npx ls-audit ./your-repo` (from [`NatanMyers/ls-to-polar-paddle-migrator`](https://github.com/NatanMyers/ls-to-polar-paddle-migrator)) to generate `MIGRATION_AUDIT.md` and inventory every SDK call, webhook, DB column, and license-key call.
 - [ ] Decide destination provider:
   - **Polar.sh**: Best if you want developer-first MoR + native License Keys (`/v1/customer-portal/license-keys/*`).
   - **Paddle Billing**: Best if you want mature B2B invoicing/VAT handling + self-hosted license compatibility via `PaddleLicenseKeyService`.

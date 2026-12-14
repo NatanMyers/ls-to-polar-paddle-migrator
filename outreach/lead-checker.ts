@@ -39,7 +39,7 @@ const LS_SIGNALS: readonly SignalPattern[] = [
 ];
 
 const USER_AGENT =
-  'ls-to-polar-paddle-migrator-checker/1.0 (+https://github.com/nossontzvi/ls-to-polar-paddle-migrator; polite-public-check)';
+  'ls-to-polar-paddle-migrator-checker/1.0 (+https://github.com/NatanMyers/ls-to-polar-paddle-migrator; polite-public-check)';
 
 function normalizeDomain(raw: string): string | null {
   const trimmed = raw.trim().replace(/^#.*$/, '').trim();

@@ -11,7 +11,7 @@
 Hey {{FirstName}} — noticed {{ProductName}} is still loading {{ObservedSignal}} ahead of the March 31, 2027 Lemon Squeezy shutdown.
 
 I open-sourced a TypeScript migration kit (MIT) that audits LS SDK/webhook/license-key touchpoints and ships drop-in Polar.sh + Paddle Billing webhook adapters + a PayPal grace-period checklist (since LS PayPal subs can't auto-migrate):
-https://github.com/nossontzvi/ls-to-polar-paddle-migrator
+https://github.com/NatanMyers/ls-to-polar-paddle-migrator
 
 Totally free to use in-house. If you'd rather not pull dev time off roadmap, I also execute fixed-price **$650 72-hour migration PRs** — **50% due only after sandbox webhook tests pass**, remainder on merge.
 
@@ -24,7 +24,7 @@ Either way, hope the auditor saves your team a couple days.
 Hey {{FirstName}},
 
 Saw {{ProductName}} is running on Lemon Squeezy (`{{ObservedSignal}}`). With LS closed to new sellers (Nov 16) and shutting down March 31, 2027, I built an open-source TS migration kit for indie SaaS founders moving to Polar.sh or Paddle Billing:
-https://github.com/nossontzvi/ls-to-polar-paddle-migrator
+https://github.com/NatanMyers/ls-to-polar-paddle-migrator
 
 It includes:
 - A CLI scanner that outputs a line-by-line `MIGRATION_AUDIT.md`
@@ -43,7 +43,7 @@ Hi {{FirstName}},
 
 I noticed {{ProductName}}'s public pricing page still points to {{ObservedSignal}}. With Lemon Squeezy closed to new sellers and shutting down on **March 31, 2027**, I put together a clean, MIT-licensed TypeScript toolkit to make moving to **Polar.sh** or **Paddle Billing** boring:
 
-**Repo:** https://github.com/nossontzvi/ls-to-polar-paddle-migrator
+**Repo:** https://github.com/NatanMyers/ls-to-polar-paddle-migrator
 
 In ~5 seconds, `ls-audit` generates a `MIGRATION_AUDIT.md` of every SDK call, webhook handler, HMAC check, DB ID column, and license-key call in your repo. It also includes drop-in Polar/Paddle adapters, a license-key compatibility layer, and a runbook for the biggest gotcha most teams miss: **PayPal subscriptions cannot auto-migrate off Lemon Squeezy** and need a grace-period re-billing + anti-double-bill webhook flow.
 
@@ -53,4 +53,4 @@ Would a quick 5-minute audit of your checkout/webhook setup be helpful?
 
 Best,  
 Nathan Myers  
-nossontzvim@gmail.com | https://github.com/nossontzvi
+nossontzvim@gmail.com | https://github.com/NatanMyers

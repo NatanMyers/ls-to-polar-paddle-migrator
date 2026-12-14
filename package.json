@@ -28,13 +28,13 @@
     "typescript"
   ],
   "author": "Nathan Myers <nossontzvim@gmail.com>",
-  "homepage": "https://github.com/nossontzvi/ls-to-polar-paddle-migrator#readme",
+  "homepage": "https://github.com/NatanMyers/ls-to-polar-paddle-migrator#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nossontzvi/ls-to-polar-paddle-migrator.git"
+    "url": "git+https://github.com/NatanMyers/ls-to-polar-paddle-migrator.git"
   },
   "bugs": {
-    "url": "https://github.com/nossontzvi/ls-to-polar-paddle-migrator/issues"
+    "url": "https://github.com/NatanMyers/ls-to-polar-paddle-migrator/issues"
   },
   "license": "MIT",
   "engines": {
